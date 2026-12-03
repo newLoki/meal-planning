@@ -1,0 +1,149 @@
+{
+  "week_label": "2026-W49",
+  "servings": 2,
+  "recipes": [
+    {
+      "date": "2026-12-05",
+      "meal": "dinner",
+      "name": "Glutenfreie Hähnchen-Burritos mit schwarzen Bohnen, Reis & Limetten-Crema",
+      "type": "meat",
+      "prep_min": 25,
+      "cook_min": 20,
+      "category": "Hauptgericht",
+      "tagline": "Saftig gewürzte Hähnchen-Burritos mit Bohnen, Mais, Reis und frischer Limetten-Crema.",
+      "ingredients": [
+        { "amount": 300, "unit": "g", "name": "Hähnchenbrustfilet" },
+        { "amount": 4, "unit": "Stück", "name": "Große glutenfreie Wraps" },
+        { "amount": 100, "unit": "g", "name": "Langkornreis" },
+        { "amount": 400, "unit": "g", "name": "Schwarze Bohnen (Dose)" },
+        { "amount": 150, "unit": "g", "name": "Mais (Dose)" },
+        { "amount": 1, "unit": "Stück", "name": "Paprika" },
+        { "amount": 1, "unit": "Stück", "name": "Rote Zwiebel" },
+        { "amount": 150, "unit": "g", "name": "Laktosefreie Crème fraîche" },
+        { "amount": 1, "unit": "Stück", "name": "Limette" },
+        { "amount": 1, "unit": "EL", "name": "Olivenöl" },
+        { "amount": 1, "unit": "TL", "name": "Kreuzkümmel" },
+        { "amount": 1, "unit": "TL", "name": "Paprikapulver edelsüß" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Langkornreis nach Packungsanweisung in leicht gesalzenem Wasser garen.",
+        "Hähnchenbrustfilet in kleine Streifen schneiden. Paprika entkernen und würfeln, rote Zwiebel fein hacken. Schwarze Bohnen und Mais abgießen und abspülen.",
+        "Olivenöl in einer großen Pfanne erhitzen und das Hähnchen mit Kreuzkümmel, Paprikapulver, Salz und Pfeffer rundherum 6-7 Minuten kräftig anbraten.",
+        "Paprika und Zwiebel zugeben und 4 Minuten mitbraten. Bohnen, Mais und den gekochten Reis unterheben und alles zusammen 3 Minuten erhitzen.",
+        "Laktosefreie Crème fraîche mit dem Saft einer halben Limette und einer Prise Salz verrühren.",
+        "Glutenfreie Wraps nach Packungsanweisung kurz erwärmen, mit der Hähnchen-Reis-Bohnen-Mischung und Limetten-Crema füllen, fest einrollen und servieren."
+      ],
+      "tips": [
+        "Glutenfreie Wraps unbedingt vor dem Rollen kurz erwärmen, damit sie geschmeidig bleiben und nicht brechen."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "meal": "dinner",
+      "name": "Knuspriges glutenfreies Schweineschnitzel mit Kartoffel-Gurken-Salat",
+      "type": "meat",
+      "prep_min": 25,
+      "cook_min": 15,
+      "category": "Hauptgericht",
+      "tagline": "Goldbraunes Schweineschnitzel in knuspriger glutenfreier Panade mit lauwarmem Kartoffel-Gurken-Salat.",
+      "ingredients": [
+        { "amount": 350, "unit": "g", "name": "Schweineschnitzel (Oberschale)" },
+        { "amount": 100, "unit": "g", "name": "Glutenfreies Paniermehl" },
+        { "amount": 3, "unit": "EL", "name": "Glutenfreies Mehl" },
+        { "amount": 2, "unit": "Stück", "name": "Eier" },
+        { "amount": 600, "unit": "g", "name": "Vorwiegend festkochende Kartoffeln" },
+        { "amount": 0.5, "unit": "Stück", "name": "Salatgurke" },
+        { "amount": 1, "unit": "Stück", "name": "Rote Zwiebel" },
+        { "amount": 150, "unit": "ml", "name": "Glutenfreie Gemüsebrühe" },
+        { "amount": 2, "unit": "EL", "name": "Weißweinessig" },
+        { "amount": 1, "unit": "TL", "name": "Mittelscharfer Senf (glutenfrei)" },
+        { "amount": 3, "unit": "EL", "name": "Neutrales Pflanzenöl" },
+        { "amount": 3, "unit": "EL", "name": "Butterschmalz" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale in Salzwasser ca. 20 Minuten gar kochen, abgießen, leicht abkühlen lassen, pellen und in Scheiben schneiden.",
+        "Rote Zwiebel fein würfeln. Gemüsebrühe erhitzen, mit Zwiebelwürfeln, Weißweinessig, Senf, Salz und Pfeffer über die warmen Kartoffelscheiben gießen und vorsichtig vermengen.",
+        "Salatgurke in dünne Scheiben hobeln, untermischen und zuletzt das Pflanzenöl unterheben. Salat durchziehen lassen.",
+        "Schweineschnitzel zwischen Frischhaltefolie flach klopfen, salzen und pfeffern. Drei tiefe Teller mit glutenfreiem Mehl, verquirlten Eiern und glutenfreiem Paniermehl bereitstellen.",
+        "Schnitzel nacheinander in Mehl wenden, durch das Ei ziehen und locker im glutenfreien Paniermehl wenden.",
+        "Butterschmalz in einer großen Pfanne erhitzen und die Schnitzel bei mittlerer bis hoher Hitze 3-4 Minuten pro Seite goldbraun ausbacken. Mit dem Kartoffel-Gurken-Salat servieren."
+      ],
+      "tips": [
+        "Butterschmalz ist praktisch laktosefrei und sorgt für echtes Schnitzelaroma.",
+        "Das glutenfreie Paniermehl nur locker andrücken, damit die Panade beim Braten schön souffliert."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "meal": "dinner",
+      "name": "Cremige Kartoffel-Lauch-Suppe mit knusprigen Speckwürfeln",
+      "type": "meat",
+      "prep_min": 15,
+      "cook_min": 25,
+      "category": "Hauptgericht",
+      "tagline": "Samtige Wintersuppe aus Kartoffeln, Lauch und Karotten mit krossem Speck-Topping.",
+      "ingredients": [
+        { "amount": 600, "unit": "g", "name": "Vorwiegend festkochende Kartoffeln" },
+        { "amount": 2, "unit": "Stangen", "name": "Lauch" },
+        { "amount": 200, "unit": "g", "name": "Karotten" },
+        { "amount": 750, "unit": "ml", "name": "Glutenfreie Gemüsebrühe" },
+        { "amount": 100, "unit": "ml", "name": "Laktosefreie Kochsahne" },
+        { "amount": 100, "unit": "g", "name": "Durchwachsener Speck (gewürfelt)" },
+        { "amount": 1, "unit": "EL", "name": "Rapsöl" },
+        { "amount": 1, "unit": "Prise", "name": "Muskatnuss" },
+        { "amount": 1, "unit": "Stück", "name": "Glutenfreies Baguette" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Glutenfreies Baguette nach Packungsanweisung im Ofen aufbacken.",
+        "Kartoffeln und Karotten schälen und in kleine Würfel schneiden. Lauch längs halbieren, gründlich waschen und in feine Ringe schneiden.",
+        "Rapsöl in einem Topf erhitzen. Kartoffeln, Karotten und Lauch darin 4-5 Minuten anschwitzen.",
+        "Mit glutenfreier Gemüsebrühe ablöschen und zugedeckt 18-20 Minuten weich köcheln lassen.",
+        "Währenddessen die Speckwürfel in einer Pfanne ohne zusätzliches Fett kross auslassen.",
+        "Suppe fein pürieren, laktosefreie Kochsahne einrühren und mit Salz, Pfeffer und Muskatnuss abschmecken. Mit Speckwürfeln und warmem Baguette servieren."
+      ],
+      "tips": [
+        "Bei gekörnter Gemüsebrühe unbedingt auf das glutenfrei-Siegel achten, da oft Weizenstärke enthalten ist."
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "meal": "dinner",
+      "name": "Mediterrane Ofen-Gnocchi-Pfanne mit Ofengemüse, Feta & Kräutern",
+      "type": "vegetarian",
+      "prep_min": 15,
+      "cook_min": 25,
+      "category": "Hauptgericht",
+      "tagline": "Im Ofen geröstete glutenfreie Gnocchi mit buntem Gemüse, Kräutern und gebackenem laktosefreiem Feta.",
+      "ingredients": [
+        { "amount": 500, "unit": "g", "name": "Glutenfreie Kartoffel-Gnocchi" },
+        { "amount": 2, "unit": "Stück", "name": "Paprika" },
+        { "amount": 300, "unit": "g", "name": "Karotten" },
+        { "amount": 1, "unit": "Stück", "name": "Zucchini" },
+        { "amount": 250, "unit": "g", "name": "Kirschtomaten" },
+        { "amount": 150, "unit": "g", "name": "Laktosefreier Feta" },
+        { "amount": 2, "unit": "Zehen", "name": "Knoblauch" },
+        { "amount": 3, "unit": "EL", "name": "Olivenöl" },
+        { "amount": 2, "unit": "TL", "name": "Italienische Kräuter" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+        "Karotten schälen und in dünne Scheiben schneiden. Paprika und Zucchini würfeln, Kirschtomaten halbieren und Knoblauch fein hacken.",
+        "Gemüse zusammen mit den ungekochten glutenfreien Gnocchi auf ein mit Backpapier ausgelegtes Backblech geben.",
+        "Olivenöl, Knoblauch, italienische Kräuter, Salz und Pfeffer darübergeben und alles gut vermengen.",
+        "Laktosefreien Feta im Ganzen oder grob zerbröckelt in die Mitte auf das Gemüse setzen.",
+        "Im vorgeheizten Ofen 22-25 Minuten backen, bis das Gemüse weich geröstet und der Feta leicht gebräunt ist. Vor dem Servieren den Feta unterheben."
+      ],
+      "tips": [
+        "Glutenfreie Gnocchi ohne Vorkochen direkt auf das Blech geben – so werden sie außen leicht knusprig und nicht matschig."
+      ]
+    }
+  ]
+}
