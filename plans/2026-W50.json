@@ -1,0 +1,189 @@
+{
+  "week_label": "2026-W50",
+  "servings": 2,
+  "recipes": [
+    {
+      "date": "2026-12-10",
+      "meal": "dinner",
+      "name": "Hähnchen Hawaii mit Backofen-Pommes",
+      "type": "meat",
+      "prep_min": 15,
+      "cook_min": 30,
+      "category": "Hauptgericht",
+      "tagline": "Saftige Hähnchenbrust mit Ananas und laktosefreiem Käse überbacken, dazu knusprige Ofenpommes.",
+      "ingredients": [
+        { "amount": 350, "unit": "g", "name": "Hähnchenbrustfilet" },
+        { "amount": 1, "unit": "Dose", "name": "Ananas-Scheiben (im eigenen Saft)" },
+        { "amount": 100, "unit": "g", "name": "laktosefreier Gouda (gerieben)" },
+        { "amount": 100, "unit": "ml", "name": "laktosefreie Kochcreme" },
+        { "amount": 500, "unit": "g", "name": "Kartoffeln (festkochend)" },
+        { "amount": 2, "unit": "EL", "name": "Olivenöl" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" },
+        { "name": "Edelsüß-Paprika (glutenfrei)" },
+        { "name": "Currypulver (glutenfrei)" }
+      ],
+      "steps": [
+        "Backofen auf 200 °C Umluft vorheizen. Kartoffeln schälen, in Pommes-Stifte schneiden, trocken tupfen, mit Olivenöl, Salz und Paprikapulver mischen und auf einem Blech ca. 30 Min. knusprig backen.",
+        "Hähnchenbrustfilets salzen, pfeffern und in einer Pfanne von beiden Seiten kurz scharf anbraten, dann in eine Auflaufform legen.",
+        "Laktosefreie Kochcreme mit etwas Currypulver und einem Schuss Ananassaft verrühren und über das Fleisch geben.",
+        "Ananasscheiben auf die Hähnchenfilets legen, mit laktosefreiem Gouda bestreuen und die letzten 15 Min. mit in den Ofen schieben, bis der Käse geschmolzen ist."
+      ],
+      "tips": [
+        "Bei Gewürzmischungen (Curry, Paprika) auf „glutenfrei“-Kennzeichnung achten.",
+        "Kartoffelstifte vor dem Ölen gut abtrocknen, damit sie im Ofen besonders knusprig werden."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "meal": "dinner",
+      "name": "Klassisches Kartoffelgratin",
+      "type": "vegetarian",
+      "prep_min": 15,
+      "cook_min": 45,
+      "category": "Hauptgericht",
+      "tagline": "Cremiges, goldbraun überbackenes Kartoffelgratin mit feiner Knoblauch-Muskat-Note.",
+      "ingredients": [
+        { "amount": 700, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 200, "unit": "ml", "name": "laktosefreie Sahne" },
+        { "amount": 100, "unit": "ml", "name": "laktosefreie Milch" },
+        { "amount": 100, "unit": "g", "name": "laktosefreier Gouda (gerieben)" },
+        { "amount": 1, "unit": "Zehe", "name": "Knoblauch" },
+        { "amount": 1, "unit": "TL", "name": "laktosefreie Butter" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" },
+        { "name": "Muskatnuss" }
+      ],
+      "steps": [
+        "Backofen auf 180 °C Umluft vorheizen. Auflaufform mit Knoblauchzehe ausreiben und mit laktosefreier Butter einfetten.",
+        "Kartoffeln schälen, in ca. 2–3 mm dünne Scheiben hobeln und dachziegelartig in die Form schichten.",
+        "Laktosefreie Sahne und Milch mit gepresstem Knoblauch, Salz, Pfeffer und reichlich Muskatnuss verquirlen und über die Kartoffeln gießen.",
+        "Mit laktosefreiem Reibekäse bestreuen und ca. 40–45 Min. goldbraun backen."
+      ],
+      "tips": [
+        "Kartoffelscheiben nach dem Hobeln nicht abwaschen, damit die natürliche Kartoffelstärke die Sauce bindet (ganz ohne Mehl)."
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "meal": "dinner",
+      "name": "Salzkartoffeln mit Rahmspinat und Spiegelei",
+      "type": "vegetarian",
+      "prep_min": 10,
+      "cook_min": 20,
+      "category": "Hauptgericht",
+      "tagline": "Deftiger Klassiker mit zartem Blattspinat in laktosefreier Rahmsauce und Spiegeleiern.",
+      "ingredients": [
+        { "amount": 500, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 450, "unit": "g", "name": "Blattspinat (TK, ungewürzt)" },
+        { "amount": 4, "unit": "Stück", "name": "Eier" },
+        { "amount": 100, "unit": "ml", "name": "laktosefreie Kochcreme" },
+        { "amount": 1, "unit": "Stück", "name": "Zwiebel" },
+        { "amount": 1, "unit": "EL", "name": "laktosefreie Butter" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" },
+        { "name": "Muskatnuss" }
+      ],
+      "steps": [
+        "Kartoffeln schälen, vierteln und in Salzwasser ca. 20 Min. gar kochen.",
+        "Zwiebel fein würfeln, in etwas laktosefreier Butter glasig dünsten, TK-Blattspinat zugeben und bei mittlerer Hitze auftauen und zusammenfallen lassen.",
+        "Laktosefreie Kochcreme unter den Spinat rühren, kurz einköcheln lassen und mit Salz, Pfeffer und Muskatnuss abschmecken.",
+        "In einer zweiten Pfanne 4 Spiegeleier braten und zusammen mit Salzkartoffeln und Rahmspinat servieren."
+      ],
+      "tips": [
+        "Reinen TK-Blattspinat ohne fertige Rahm- oder Mehlschwitze-Zusätze verwenden, um sicher gluten- und laktosefrei zu bleiben."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "meal": "dinner",
+      "name": "Braten mit Dattelfüllung & Ofengemüse",
+      "type": "meat",
+      "prep_min": 25,
+      "cook_min": 45,
+      "category": "Hauptgericht",
+      "tagline": "Zarter Sonntagsbraten mit süß-herzhafter Dattelfüllung, geschmort mit Karotten und Kartoffeln.",
+      "ingredients": [
+        { "amount": 500, "unit": "g", "name": "Schweinefilet" },
+        { "amount": 100, "unit": "g", "name": "getrocknete Datteln (entsteint)" },
+        { "amount": 50, "unit": "g", "name": "Schinkenspeckwürfel" },
+        { "amount": 400, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 300, "unit": "g", "name": "Karotten" },
+        { "amount": 250, "unit": "ml", "name": "Gemüsebrühe (glutenfrei)" },
+        { "amount": 1, "unit": "EL", "name": "Butterschmalz" },
+        { "amount": 1, "unit": "TL", "name": "Thymian" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Backofen auf 180 °C Umluft vorheizen. Datteln fein hacken und mit den Speckwürfeln und Thymian mischen.",
+        "Schweinefilet längs einschneiden (nicht durchschneiden), aufklappen, leicht flach klopfen, innen salzen und pfeffern, mit der Dattel-Speck-Mischung füllen, zusammenklappen und mit Küchengarn binden.",
+        "Braten in einem Bräter in heißem Butterschmalz rundherum scharf anbraten. Geputzte, grob geschnittene Karotten und Kartoffeln dazugeben, mit glutenfreier Brühe ablöschen und zugedeckt ca. 35–40 Min. im Ofen schmoren (die letzten 10 Min. ohne Deckel)."
+      ],
+      "tips": [
+        "Falls du die Sauce am Ende leicht abbinden möchtest, einfach 1 TL Speisestärke (Mais- oder Kartoffelstärke, von Natur aus GF) in kaltem Wasser anrühren und einrühren."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "meal": "dinner",
+      "name": "Klassische Hühnersuppe mit Kartoffeln",
+      "type": "meat",
+      "prep_min": 15,
+      "cook_min": 35,
+      "category": "Suppe",
+      "tagline": "Kräftige, wohltuende Hühnersuppe mit zartem Hähnchenfleisch, Karotten und Kartoffelwürfeln.",
+      "ingredients": [
+        { "amount": 350, "unit": "g", "name": "Hähnchenbrustfilet" },
+        { "amount": 300, "unit": "g", "name": "Karotten" },
+        { "amount": 300, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 1, "unit": "Bund", "name": "Suppengrün (Lauch, Sellerie, Petersilie)" },
+        { "amount": 1000, "unit": "ml", "name": "Hühnerbrühe (glutenfrei)" },
+        { "amount": 1, "unit": "Blatt", "name": "Lorbeerblatt" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Karotten, Kartoffeln und Suppengrün putzen und in mundgerechte Würfel bzw. Ringe schneiden. Petersilie für später beiseitelegen.",
+        "Hühnerbrühe mit dem Lorbeerblatt aufkochen, das Gemüse und die ganzen Hähnchenbrustfilets hineingeben und bei schwacher Hitze ca. 25 Min. sanft köcheln lassen.",
+        "Hähnchenbrust herausnehmen, mit zwei Gabeln zerzupfen oder würfeln, zurück in die Suppe geben, Lorbeerblatt entfernen und mit Salz, Pfeffer und frischer Petersilie abschmecken."
+      ],
+      "tips": [
+        "Kartoffelwürfel dienen als natürliche, glutenfreie Sättigungseinlage statt Suppennudeln.",
+        "Bei gekörnter Hühnerbrühe unbedingt auf die Kennzeichnung „glutenfrei“ achten."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "meal": "dinner",
+      "name": "Bunter Wintersalat mit Spinat, Datteln & Feta",
+      "type": "vegetarian",
+      "prep_min": 15,
+      "cook_min": 10,
+      "category": "Salat",
+      "tagline": "Frischer, knackiger Wintersalat mit karamellisierten Datteln, laktosefreiem Hirtenkäse und Walnüssen.",
+      "ingredients": [
+        { "amount": 100, "unit": "g", "name": "junger Blattspinat (frisch)" },
+        { "amount": 100, "unit": "g", "name": "Feldsalat" },
+        { "amount": 100, "unit": "g", "name": "getrocknete Datteln (entsteint)" },
+        { "amount": 150, "unit": "g", "name": "laktosefreier Hirtenkäse (Feta)" },
+        { "amount": 40, "unit": "g", "name": "Walnusskerne" },
+        { "amount": 3, "unit": "EL", "name": "Olivenöl" },
+        { "amount": 2, "unit": "EL", "name": "Weißweinessig" },
+        { "amount": 1, "unit": "TL", "name": "mittelscharfer Senf (glutenfrei)" },
+        { "amount": 1, "unit": "TL", "name": "Honig" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Frischen Blattspinat und Feldsalat gründlich waschen und trocken schleudern.",
+        "Walnüsse in einer trockenen Pfanne kurz anrösten und herausnehmen. Entsteinte Datteln halbieren und in einer Pfanne mit einem kleinen Tropfen Öl 2–3 Min. leicht karamellisieren lassen.",
+        "Aus Olivenöl, Essig, glutenfreiem Senf, Honig, Salz und Pfeffer ein Dressing anrühren.",
+        "Salat mit dem Dressing mischen, auf Tellern anrichten und mit warmen Datteln, zerbröseltem laktosefreiem Hirtenkäse und Walnüssen toppen."
+      ],
+      "tips": [
+        "Bei Senf auf eine Sorte ohne Weizenmehl oder Malzessig achten."
+      ]
+    }
+  ]
+}
