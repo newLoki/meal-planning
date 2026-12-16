@@ -1,0 +1,169 @@
+{
+  "week_label": "2026-W51",
+  "servings": 2,
+  "recipes": [
+    {
+      "date": "2026-12-18",
+      "meal": "dinner",
+      "name": "Mediterran gefüllte Hähnchenbrust mit getrockneten Tomaten, Spinat und Reis",
+      "type": "meat",
+      "prep_min": 20,
+      "cook_min": 25,
+      "category": "Hauptgericht",
+      "tagline": "Saftige Hähnchenbrust mit würziger Spinat-Tomaten-Füllung und lockerem Reis.",
+      "ingredients": [
+        { "amount": 350, "unit": "g", "name": "Hähnchenbrustfilet" },
+        { "amount": 150, "unit": "g", "name": "frischer Blattspinat" },
+        { "amount": 60, "unit": "g", "name": "getrocknete Tomaten in Öl" },
+        { "amount": 100, "unit": "g", "name": "veganer Frischkäse (Mandel- oder Sojabasis)" },
+        { "amount": 150, "unit": "g", "name": "Jasmin- oder Basmatireis" },
+        { "amount": 1, "unit": "Zehe", "name": "Knoblauch" },
+        { "amount": 1, "unit": "EL", "name": "Olivenöl" },
+        { "name": "italienische Kräuter (glutenfrei)" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Reis nach Packungsanweisung in Salzwasser garen.",
+        "Knoblauch fein hacken und getrocknete Tomaten klein schneiden. Spinat in etwas Öl kurz zusammenfallen lassen, mit veganem Frischkäse, getrockneten Tomaten, Knoblauch, Salz und Pfeffer verrühren.",
+        "Hähnchenbrustfilets seitlich taschenförmig einschneiden, mit der Spinat-Mischung füllen und mit Zahnstochern verschließen.",
+        "Gefüllte Hähnchenbrust in einer Pfanne von beiden Seiten goldbraun anbraten und bei mittlerer Hitze ca. 15–18 Minuten durchgaren. Zusammen mit dem Reis servieren."
+      ],
+      "tips": [
+        "Achte beim veganen Frischkäse darauf, dass er sowohl glutenfrei als auch frei von Milcheiweiß ist."
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "meal": "dinner",
+      "name": "Kartoffelgratin mit Brokkoli und Kochschinken",
+      "type": "meat",
+      "prep_min": 20,
+      "cook_min": 40,
+      "category": "Hauptgericht",
+      "tagline": "Herzhafter Ofenklassiker mit cremig-pflanzlicher Sauce und goldbrauner Kruste.",
+      "ingredients": [
+        { "amount": 600, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 350, "unit": "g", "name": "Brokkoli" },
+        { "amount": 150, "unit": "g", "name": "Kochschinken (glutenfrei)" },
+        { "amount": 250, "unit": "ml", "name": "vegane Kochcreme (glutenfrei)" },
+        { "amount": 150, "unit": "g", "name": "veganer Reibekäse" },
+        { "amount": 100, "unit": "ml", "name": "Gemüsebrühe (glutenfrei)" },
+        { "amount": 1, "unit": "Zehe", "name": "Knoblauch" },
+        { "name": "Muskatnuss" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln schälen und in dünne Scheiben schneiden. Brokkoli in kleine Röschen teilen.",
+        "Kochschinken würfeln. Kartoffeln, Brokkoli und Schinken abwechselnd in eine gefettete Auflaufform schichten.",
+        "Vegane Kochcreme, Gemüsebrühe, gepressten Knoblauch, Salz, Pfeffer und Muskatnuss glatt rühren und gleichmäßig über den Auflauf gießen.",
+        "Mit veganem Reibekäse bestreuen und im Ofen ca. 35–40 Minuten goldbraun backen."
+      ],
+      "tips": [
+        "Bei veganer Hafer-Kochcreme unbedingt auf das „glutenfrei“-Siegel achten (alternativ Soja- oder Reis-Kochcreme verwenden)."
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "meal": "dinner",
+      "name": "Klassischer Rinderschmorbraten in Rotweinsauce mit Rosmarinkartoffeln und Rosenkohl",
+      "type": "meat",
+      "prep_min": 25,
+      "cook_min": 120,
+      "category": "Hauptgericht",
+      "tagline": "Langsam geschmortes Rindfleisch in kräftiger Rotweinsauce mit ofengerösteten Rosmarinkartoffeln.",
+      "ingredients": [
+        { "amount": 600, "unit": "g", "name": "Rinderschmorbraten (Schulter oder Keule)" },
+        { "amount": 400, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 200, "unit": "g", "name": "Karotten" },
+        { "amount": 350, "unit": "g", "name": "Rosenkohl" },
+        { "amount": 200, "unit": "ml", "name": "trockener Rotwein" },
+        { "amount": 300, "unit": "ml", "name": "Rinder- oder Gemüsebrühe (glutenfrei)" },
+        { "amount": 2, "unit": "EL", "name": "Tomatenmark" },
+        { "amount": 1, "unit": "Stück", "name": "Zwiebel" },
+        { "amount": 2, "unit": "Zehen", "name": "Knoblauch" },
+        { "amount": 2, "unit": "Zweige", "name": "frischer Rosmarin" },
+        { "amount": 3, "unit": "EL", "name": "Olivenöl" },
+        { "amount": 1, "unit": "Blatt", "name": "Lorbeerblatt" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Backofen auf 160 °C Ober-/Unterhitze vorheizen. Rindfleisch rundherum salzen, pfeffern und in einem ofenfesten Bräter in 1 EL Öl kräftig anbraten, anschließend herausnehmen.",
+        "Zwiebel, Karotten und 1 Zehe Knoblauch grob würfeln und im Bratensatz anrösten. Tomatenmark einrühren, mit Rotwein ablöschen und kurz einkochen lassen.",
+        "Brühe, Lorbeerblatt und 1 Rosmarinzweig zugeben, das Fleisch wieder einlegen und zugedeckt im Ofen ca. 90–100 Minuten weich schmoren.",
+        "40 Minuten vor Garzeitende die Kartoffeln in Spalten schneiden, mit dem restlichen Rosmarin, gepresstem Knoblauch, 1 EL Öl und Salz mischen und auf einem Blech im Ofen mitbacken. Rosenkohl putzen, halbieren und in einer Pfanne in 1 EL Öl ca. 10–12 Minuten goldbraun braten.",
+        "Fleisch aus dem Bräter nehmen, die Sauce durch ein Sieb passieren, abschmecken und alles zusammen servieren."
+      ],
+      "tips": [
+        "Falls die Sauce mehr Bindung haben soll, 1 TL Speisestärke (glutenfrei) mit etwas kaltem Wasser glatt rühren und kurz aufkochen."
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "meal": "dinner",
+      "name": "Winterliche Kürbis-Karotten-Ingwer-Suppe mit gerösteten Kürbiskernen",
+      "type": "vegetarian",
+      "prep_min": 15,
+      "cook_min": 25,
+      "category": "Suppe",
+      "tagline": "Wärmende, samtige Wintersuppe mit feiner Ingwernote und knackigen Kürbiskernen.",
+      "ingredients": [
+        { "amount": 700, "unit": "g", "name": "Hokkaido-Kürbis" },
+        { "amount": 300, "unit": "g", "name": "Karotten" },
+        { "amount": 200, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 1, "unit": "Stück", "name": "frischer Ingwer (ca. 2 cm)" },
+        { "amount": 1, "unit": "Stück", "name": "Zwiebel" },
+        { "amount": 200, "unit": "ml", "name": "Kokosmilch" },
+        { "amount": 600, "unit": "ml", "name": "Gemüsebrühe (glutenfrei)" },
+        { "amount": 30, "unit": "g", "name": "Kürbiskerne" },
+        { "amount": 1, "unit": "EL", "name": "Olivenöl" },
+        { "name": "Kurkuma" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Hokkaido-Kürbis entkernen und samt Schale würfeln. Karotten und Kartoffeln schälen und in Stücke schneiden. Zwiebel und Ingwer schälen und fein hacken.",
+        "Zwiebel und Ingwer in einem Topf in Olivenöl glasig dünsten. Kürbis, Karotten und Kartoffeln zugeben und ca. 3 Minuten mitdünsten.",
+        "Mit Gemüsebrühe ablöschen und zugedeckt ca. 20 Minuten weich köcheln lassen.",
+        "Kürbiskerne in einer trockenen Pfanne goldbraun rösten. Suppe fein pürieren, Kokosmilch unterrühren, mit Salz, Pfeffer und Kurkuma abschmecken und mit den Kürbiskernen garnieren."
+      ],
+      "tips": [
+        "Hokkaido-Kürbis muss nicht geschält werden, und die Kartoffeln sorgen ganz ohne Mehl für eine cremige, glutenfreie Bindung."
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "meal": "dinner",
+      "name": "Schweinefilet-Medaillons in cremiger Senf-Spinat-Sauce mit Kartoffelstampf",
+      "type": "meat",
+      "prep_min": 15,
+      "cook_min": 20,
+      "category": "Hauptgericht",
+      "tagline": "Zarte Schweinefilet-Medaillons in würziger Senfsauce mit frischem Spinat und Kartoffelstampf.",
+      "ingredients": [
+        { "amount": 350, "unit": "g", "name": "Schweinefilet" },
+        { "amount": 300, "unit": "g", "name": "Kartoffeln (vorwiegend festkochend)" },
+        { "amount": 150, "unit": "g", "name": "frischer Blattspinat" },
+        { "amount": 200, "unit": "ml", "name": "Kokosmilch" },
+        { "amount": 100, "unit": "ml", "name": "Gemüsebrühe (glutenfrei)" },
+        { "amount": 1, "unit": "EL", "name": "mittelscharfer Senf (glutenfrei)" },
+        { "amount": 1, "unit": "Zehe", "name": "Knoblauch" },
+        { "amount": 1, "unit": "EL", "name": "Olivenöl" },
+        { "name": "Muskatnuss" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Kartoffeln schälen, würfeln und in Salzwasser ca. 15–18 Minuten weich kochen.",
+        "Schweinefilet in ca. 2 cm dicke Medaillons schneiden, salzen und pfeffern. In Olivenöl von beiden Seiten je 2–3 Minuten scharf anbraten und warm stellen.",
+        "Gehackten Knoblauch im Bratensatz anschwitzen, mit Gemüsebrühe und Kokosmilch ablöschen, Senf einrühren und kurz einköcheln lassen.",
+        "Blattspinat in der Sauce zusammenfallen lassen und die Medaillons kurz darin ziehen lassen. Kartoffeln abgießen, mit etwas Kochwasser und Muskat stampfen und zusammen servieren."
+      ],
+      "tips": [
+        "Viele Senfsorten sind von Natur aus glutenfrei, manche enthalten jedoch Malzessig oder Weizenmehl – kurz die Zutatenliste prüfen."
+      ]
+    }
+  ]
+}
