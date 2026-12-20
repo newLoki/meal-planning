@@ -1,0 +1,160 @@
+{
+  "week_label": "2026-W52",
+  "servings": 2,
+  "recipes": [
+    {
+      "date": "2026-12-24",
+      "meal": "dinner",
+      "name": "Würstchen mit Kartoffelsalat (Miracle Whip)",
+      "type": "meat",
+      "prep_min": 25,
+      "cook_min": 25,
+      "category": "Hauptgericht",
+      "tagline": "Klassischer, cremiger Heiligabend-Kartoffelsalat mit knackigen Würstchen.",
+      "ingredients": [
+        { "amount": 1, "unit": "Packung", "name": "Wiener Würstchen (GF/LF)" },
+        { "amount": 750, "unit": "g", "name": "Kartoffeln (festkochend)" },
+        { "amount": 1, "unit": "Glas", "name": "Miracle Whip" },
+        { "amount": 1, "unit": "Glas", "name": "Gewürzgurken" },
+        { "amount": 1, "unit": "Stück", "name": "Zwiebel" },
+        { "amount": 1, "unit": "TL", "name": "Senf (GF)" },
+        { "amount": 100, "unit": "ml", "name": "Gemüsebrühe (GF)" },
+        { "amount": 1, "unit": "Bund", "name": "Schnittlauch" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale kochen, abschrecken, pellen und in Scheiben schneiden.",
+        "Zwiebel und Gewürzgurken fein würfeln.",
+        "Miracle Whip mit etwas Gurkenwasser, Senf und Gemüsebrühe glatt rühren, mit Salz und Pfeffer abschmecken.",
+        "Alles mit den Kartoffelscheiben vermengen und kurz durchziehen lassen.",
+        "Wiener Würstchen in heißem Wasser ziehen lassen und mit Schnittlauch servieren."
+      ],
+      "tips": [
+        "Prüfe bei Wiener Würstchen und Miracle Whip auf der Packung auf gluten- und laktosefreie Deklaration."
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "meal": "dinner",
+      "name": "Weihnachtliche Entenbrust mit Orangensauce, Rotkohl & Kartoffelklößen",
+      "type": "meat",
+      "prep_min": 20,
+      "cook_min": 45,
+      "category": "Hauptgericht",
+      "tagline": "Zart rosa gebratene Entenbrust mit festlicher Orangensauce, Rotkohl und Klößen.",
+      "ingredients": [
+        { "amount": 2, "unit": "Stück", "name": "Entenbrustfilets" },
+        { "amount": 2, "unit": "Stück", "name": "Orangen" },
+        { "amount": 1, "unit": "Glas", "name": "Apfelrotkohl (GF/LF)" },
+        { "amount": 1, "unit": "Packung", "name": "Kartoffelklöße (GF/LF)" },
+        { "amount": 400, "unit": "ml", "name": "Geflügelfond (GF)" },
+        { "amount": 1, "unit": "EL", "name": "Speisestärke" },
+        { "amount": 1, "unit": "Prise", "name": "Zimt" },
+        { "amount": 1, "unit": "Stück", "name": "Sternanis" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Hautseite der Entenbrust rautenförmig einritzen (nicht ins Fleisch schneiden) und kräftig salzen.",
+        "Entenbrust mit der Hautseite nach unten in eine kalte Pfanne legen und bei mittlerer Hitze 8–10 Min. knusprig ausbraten.",
+        "Wenden, kurz anbraten und im Ofen bei 140 °C ca. 20–25 Min. rosa ziehen lassen.",
+        "Bratfett abgießen, mit Orangensaft und Geflügelfond ablöschen, Zimt und Sternanis zugeben, einkochen und mit Speisestärke binden.",
+        "Kartoffelklöße und Rotkohl nach Packungsanweisung zubereiten und alles zusammen anrichten."
+      ],
+      "tips": [
+        "Bei fertigem Rotkohl und Klößen auf glutenfreie und laktosefreie Zutaten achten."
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "meal": "dinner",
+      "name": "Ristorante Pizza (GF) mit Champignons & Kochschinken",
+      "type": "meat",
+      "prep_min": 5,
+      "cook_min": 15,
+      "category": "Hauptgericht",
+      "tagline": "Unkompliziertes Post-Feiertags-Essen, aufgepimpt mit frischen Champignons und Kochschinken.",
+      "ingredients": [
+        { "amount": 2, "unit": "Packungen", "name": "Dr. Oetker Ristorante Pizza Glutenfrei" },
+        { "amount": 150, "unit": "g", "name": "Champignons" },
+        { "amount": 100, "unit": "g", "name": "Kochschinken (GF/LF)" }
+      ],
+      "steps": [
+        "Backofen nach Packungsanweisung vorheizen.",
+        "Champignons putzen und in dünne Scheiben schneiden, Kochschinken in mundgerechte Stücke zupfen.",
+        "Die glutenfreien Tiefkühlpizzen zusätzlich mit Champignons und Kochschinken belegen.",
+        "Nach Packungsanweisung goldbraun und knusprig backen."
+      ],
+      "tips": [
+        "Bei Bedarf auf laktosefreien Mozzarella / Käseersatz achten bzw. die Zutatenliste der Ristorante Pizza prüfen."
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "meal": "dinner",
+      "name": "Klassische Rinderrouladen mit Kartoffeln & Buttergemüse",
+      "type": "meat",
+      "prep_min": 25,
+      "cook_min": 90,
+      "category": "Hauptgericht",
+      "tagline": "Deftige Sonntagsrouladen in kräftiger Schmorsauce mit Salzkartoffeln und Buttergemüse.",
+      "ingredients": [
+        { "amount": 4, "unit": "Stück", "name": "Rinderrouladen" },
+        { "amount": 1, "unit": "Packung", "name": "Speck" },
+        { "amount": 2, "unit": "EL", "name": "Senf (GF)" },
+        { "amount": 4, "unit": "Stück", "name": "Gewürzgurken" },
+        { "amount": 2, "unit": "Stück", "name": "Zwiebeln" },
+        { "amount": 0.5, "unit": "Bund", "name": "Suppengrün" },
+        { "amount": 400, "unit": "ml", "name": "Rinderfond (GF)" },
+        { "amount": 500, "unit": "g", "name": "Kartoffeln" },
+        { "amount": 1, "unit": "Packung", "name": "TK-Buttergemüse (LF)" },
+        { "amount": 1, "unit": "EL", "name": "Speisestärke" },
+        { "name": "Öl" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Rouladen flach auslegen, salzen, pfeffern und mit Senf bestreichen. Mit Speck, Zwiebelspalten und Gewürzgurken belegen, straff aufrollen und fixieren.",
+        "In einem Bräter rundherum kräftig anbraten und kurz herausnehmen.",
+        "Kleingeschnittenes Suppengrün und restliche Zwiebel im Bräter anrösten, mit Rinderfond ablöschen und die Rouladen einlegen.",
+        "Zugedeckt ca. 75–90 Min. sanft schmoren.",
+        "In der Zwischenzeit Kartoffeln als Salzkartoffeln kochen und das Buttergemüse mit laktosefreier Butter/Margarine zubereiten.",
+        "Sauce durch ein Sieb passieren und bei Bedarf mit Speisestärke binden."
+      ],
+      "tips": [
+        "Klassisches TK-Buttergemüse enthält oft Milchbestandteile – im Zweifel ungesalzenes TK-Gemüse (z. B. Karotten/Erbsen/Blumenkohl) mit laktosefreier Butter selbst verfeinern."
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "meal": "dinner",
+      "name": "Cremige Kartoffel-Gemüse-Suppe (Vegetarisch)",
+      "type": "vegetarian",
+      "prep_min": 15,
+      "cook_min": 25,
+      "category": "Suppe",
+      "tagline": "Leichter, wärmender Ausgleichstag nach den Feiertagen und perfekte Resteverwertung.",
+      "ingredients": [
+        { "amount": 500, "unit": "g", "name": "Kartoffeln" },
+        { "amount": 0.5, "unit": "Bund", "name": "Suppengrün" },
+        { "amount": 1, "unit": "Stück", "name": "Zwiebel" },
+        { "amount": 750, "unit": "ml", "name": "Gemüsebrühe (GF)" },
+        { "amount": 200, "unit": "ml", "name": "Pflanzliche Kochcreme oder laktosefreie Sahne" },
+        { "amount": 1, "unit": "Prise", "name": "Muskat" },
+        { "name": "Öl" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Kartoffeln, Suppengrün und Zwiebel schälen und in grobe Würfel schneiden.",
+        "Zwiebel in etwas Öl glasig dünsten, dann Kartoffeln und Suppengrün kurz mitanschwitzen.",
+        "Mit Gemüsebrühe aufgießen und ca. 20 Min. weich kochen.",
+        "Fein pürieren, pflanzliche Kochcreme oder laktosefreie Sahne unterrühren und mit Salz, Pfeffer und Muskat abschmecken."
+      ],
+      "tips": [
+        "Perfekte Resteverwertung für das Suppengrün und die Kartoffeln von den Feiertagen."
+      ]
+    }
+  ]
+}
