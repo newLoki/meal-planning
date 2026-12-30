@@ -124,3 +124,25 @@
         { "amount": 400, "unit": "g", "name": "Schweinefilet" },
         { "amount": 500, "unit": "g", "name": "Festkochende Kartoffeln" },
         { "amount": 1, "unit": "Stück", "name": "Paprika" },
+        { "amount": 1, "unit": "Stück", "name": "Rote Zwiebel" },
+        { "amount": 200, "unit": "g", "name": "Laktosefreier griechischer Joghurt" },
+        { "amount": 0.5, "unit": "Stück", "name": "Salatgurke" },
+        { "amount": 2, "unit": "Zehen", "name": "Knoblauch" },
+        { "amount": 2, "unit": "EL", "name": "Gyrosgewürz (glutenfrei)" },
+        { "amount": 2, "unit": "EL", "name": "Olivenöl" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln waschen, in Spalten schneiden, mit 1 EL Olivenöl und Salz mischen und ca. 25–30 Minuten knusprig backen.",
+        "Für das Tsatsiki Gurke raspeln, gut ausdrücken und mit laktosefreiem Joghurt, 1 gepressten Knoblauchzehe, Salz und Pfeffer verrühren.",
+        "Schweinefilet in Streifen schneiden und mit dem glutenfreien Gyrosgewürz sowie 1 EL Olivenöl marinieren. Paprika und rote Zwiebel in Streifen schneiden.",
+        "Fleisch in einer heißen Pfanne kurz scharf anbraten, Gemüse und übrigen Knoblauch zugeben und weitere 5 Minuten braten.",
+        "Zusammen mit den Ofenkartoffeln und dem Tsatsiki servieren."
+      ],
+      "tips": [
+        "Bei fertigem Gyrosgewürz prüfen, ob kein Weizenmehl als Trennmittel enthalten ist."
+      ]
+    }
+  ]
+}
