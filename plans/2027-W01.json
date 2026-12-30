@@ -1,0 +1,126 @@
+{
+  "week_label": "2027-W01",
+  "servings": 2,
+  "recipes": [
+    {
+      "date": "2027-01-02",
+      "meal": "dinner",
+      "name": "Pulled-Beef-Tacos",
+      "type": "meat",
+      "prep_min": 20,
+      "cook_min": 180,
+      "category": "Hauptgericht",
+      "tagline": "Butterzart geschmortes, gezupftes Rindfleisch in warmen Maistortillas mit frischer Limette.",
+      "ingredients": [
+        { "amount": 600, "unit": "g", "name": "Rindernacken oder Rinderschulter" },
+        { "amount": 400, "unit": "ml", "name": "Rinderbrühe (glutenfrei)" },
+        { "amount": 400, "unit": "g", "name": "Stückige Tomaten" },
+        { "amount": 6, "unit": "Stück", "name": "Glutenfreie Maistortillas" },
+        { "amount": 1, "unit": "Stück", "name": "Paprika" },
+        { "amount": 1, "unit": "Stück", "name": "Rote Zwiebel" },
+        { "amount": 1, "unit": "Stück", "name": "Avocado" },
+        { "amount": 1, "unit": "Stück", "name": "Limette" },
+        { "amount": 150, "unit": "g", "name": "Laktosefreier Schmand" },
+        { "amount": 1, "unit": "Bund", "name": "Frischer Koriander" },
+        { "amount": 2, "unit": "Zehen", "name": "Knoblauch" },
+        { "amount": 2, "unit": "EL", "name": "Olivenöl" },
+        { "name": "Kreuzkümmel" },
+        { "name": "Paprikapulver edelsüß" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Rindfleisch in große Stücke schneiden, mit Salz, Pfeffer, Kreuzkümmel und Paprikapulver einreiben und in einem Bräter in Olivenöl rundherum scharf anbraten.",
+        "Zwiebel und Knoblauch würfeln, kurz mitanbraten. Stückige Tomaten und Rinderbrühe (GF) angießen.",
+        "Zugedeckt bei niedriger Hitze ca. 3 Stunden schmoren, bis das Fleisch butterzart ist.",
+        "Fleisch mit zwei Gabeln zerzupfen, in der eingekochten Sauce wenden und mit Limettensaft abschmecken.",
+        "Paprika und Avocado würfeln, Koriander hacken. Maistortillas kurz erwärmen und mit Pulled Beef, Gemüse, Avocado, laktosefreiem Schmand und Koriander füllen."
+      ],
+      "tips": [
+        "Achte darauf, dass sowohl die Rinderbrühe als auch die Gewürzmischung explizit glutenfrei sind.",
+        "Maistortillas vor dem Füllen kurz in einer trockenen Pfanne erwärmen, damit sie nicht brechen."
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "meal": "dinner",
+      "name": "Klassische Lasagne Bolognese (GF & LF)",
+      "type": "meat",
+      "prep_min": 25,
+      "cook_min": 45,
+      "category": "Hauptgericht",
+      "tagline": "Herzhafte Bolognese geschichtet mit glutenfreien Lasagneplatten und laktosefreier Béchamel.",
+      "ingredients": [
+        { "amount": 400, "unit": "g", "name": "Gemischtes Hackfleisch (Rind/Schwein)" },
+        { "amount": 200, "unit": "g", "name": "Glutenfreie Lasagneplatten" },
+        { "amount": 400, "unit": "g", "name": "Stückige Tomaten" },
+        { "amount": 1, "unit": "Stück", "name": "Rote Zwiebel" },
+        { "amount": 2, "unit": "Stück", "name": "Karotten" },
+        { "amount": 2, "unit": "Zehen", "name": "Knoblauch" },
+        { "amount": 2, "unit": "EL", "name": "Tomatenmark" },
+        { "amount": 30, "unit": "g", "name": "Laktosefreie Butter" },
+        { "amount": 30, "unit": "g", "name": "Glutenfreies Mehl" },
+        { "amount": 400, "unit": "ml", "name": "Laktosefreie Milch" },
+        { "amount": 150, "unit": "g", "name": "Laktosefreier Reibekäse (Gouda oder Mozzarella)" },
+        { "amount": 1, "unit": "EL", "name": "Olivenöl" },
+        { "name": "Oregano" },
+        { "name": "Muskatnuss" },
+        { "name": "Salz" },
+        { "name": "Pfeffer" }
+      ],
+      "steps": [
+        "Zwiebel, Knoblauch und Karotten fein würfeln und in Olivenöl anschwitzen. Hackfleisch zugeben und krümelig anbraten.",
+        "Tomatenmark kurz mitrösten, stückige Tomaten angießen und mit Oregano, Salz und Pfeffer ca. 15 Minuten köcheln lassen.",
+        "Für die Béchamel laktosefreie Butter in einem Topf schmelzen, glutenfreies Mehl einrühren und laktosefreie Milch nach und nach unter Rühren angießen. Mit Salz, Pfeffer und Muskat abschmecken.",
+        "Backofen auf 180 °C Ober-/Unterhitze vorheizen. In einer Auflaufform abwechselnd Bolognese, glutenfreie Lasagneplatten und Béchamel schichten.",
+        "Mit Béchamel und laktosefreiem Reibekäse abschließen und ca. 30 Minuten goldbraun backen."
+      ],
+      "tips": [
+        "Glutenfreie Lasagneplatten nehmen oft etwas mehr Flüssigkeit auf – die Bolognese- und Béchamelsauce daher nicht zu dick einkochen."
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meal": "dinner",
+      "name": "Thai Rotes Curry mit Hähnchen",
+      "type": "meat",
+      "prep_min": 15,
+      "cook_min": 25,
+      "category": "Hauptgericht",
+      "tagline": "Aromatisches, leicht scharfes Thai-Curry mit Hähnchen, Paprika und duftendem Jasminreis.",
+      "ingredients": [
+        { "amount": 400, "unit": "g", "name": "Hähnchenbrustfilet" },
+        { "amount": 400, "unit": "ml", "name": "Kokosmilch" },
+        { "amount": 2, "unit": "EL", "name": "Rote Currypaste (glutenfrei)" },
+        { "amount": 1, "unit": "Stück", "name": "Paprika" },
+        { "amount": 1, "unit": "Stück", "name": "Limette" },
+        { "amount": 2, "unit": "EL", "name": "Glutenfreies Tamari" },
+        { "amount": 200, "unit": "g", "name": "Jasminreis" },
+        { "amount": 1, "unit": "Bund", "name": "Frühlingszwiebeln" },
+        { "amount": 1, "unit": "EL", "name": "Pflanzenöl" },
+        { "name": "Salz" }
+      ],
+      "steps": [
+        "Jasminreis nach Packungsanweisung in leicht gesalzenem Wasser garen.",
+        "Hähnchenbrust in mundgerechte Stücke, Paprika in Streifen und Frühlingszwiebeln in Ringe schneiden.",
+        "Öl in einer Pfanne erhitzen, Hähnchen anbraten und herausnehmen. Rote Currypaste kurz in der Pfanne anrösten.",
+        "Kokosmilch und glutenfreies Tamari angießen, kurz aufkochen lassen. Hähnchen und Paprika zugeben und 10–12 Minuten köcheln lassen.",
+        "Mit Limettensaft abschmecken, mit Frühlingszwiebeln garnieren und mit Jasminreis servieren."
+      ],
+      "tips": [
+        "Unbedingt klassische Sojasauce durch glutenfreies Tamari ersetzen und bei der Currypaste auf GF-Kennzeichnung achten."
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meal": "dinner",
+      "name": "Schweinefilet-Gyros-Pfanne mit Ofenkartoffeln",
+      "type": "meat",
+      "prep_min": 15,
+      "cook_min": 30,
+      "category": "Hauptgericht",
+      "tagline": "Zartes Schweinefilet mit Gyrosgewürz, knusprigen Ofenkartoffeln und laktosefreiem Tsatsiki.",
+      "ingredients": [
+        { "amount": 400, "unit": "g", "name": "Schweinefilet" },
+        { "amount": 500, "unit": "g", "name": "Festkochende Kartoffeln" },
+        { "amount": 1, "unit": "Stück", "name": "Paprika" },
